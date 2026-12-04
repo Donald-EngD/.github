@@ -1,4 +1,5 @@
-# Donald-EngD
+<img width="2560" height="800" alt="EngD-BAnner" src="https://github.com/user-attachments/assets/cd32ce3c-c88d-4021-ac92-6c8f7f6751ff" />
+
 
 Research software from my Engineering Doctorate (EngD) at the University of Edinburgh, on the Sensing, Processing, and AI for Defence and Security programme.
 
